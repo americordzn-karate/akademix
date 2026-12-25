@@ -26,7 +26,7 @@ async function pide(accion, datos, espera) {
 /* ---- Acceso ---- */
 function verAcceso(aviso) {
   pon(app, h`<main class="acceso">
-    <div class="acceso-marca"><img src="icono.png" alt="" width="72" height="72"><h1>Akademix</h1><p>Sus módulos, actividades y calificaciones en un solo lugar.</p></div>
+    <div class="acceso-marca"><img src="icono.png" alt="" width="72" height="72"><h1>Akademix</h1><p>Sus módulos, actividades y calificaciones en un solo lugar.</p><p>Mtro. Américo Rodríguez N.</p></div>
     <form class="tarjeta acceso-caja" id="f-acceso" novalidate>
       <label for="token">Token de acceso</label>
       <input id="token" class="token" name="token" placeholder="XXXX-XXXX" maxlength="9" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="error-acceso">
