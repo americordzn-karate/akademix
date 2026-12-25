@@ -116,5 +116,6 @@ function fecha(s, hora) {
   return hora && t ? `${f}, ${t.slice(0, 5)} h` : f;
 }
 const nota = n => n == null || n === '' ? '–' : Number(n).toFixed(1);
+const conNivel = v => !v ? '' : /^\d+$/.test(v) ? 'Nivel ' + v : v;
 const COLORES = ['terracota', 'azul', 'ocre', 'verde'];
 const colorModulo = i => COLORES[i % COLORES.length];

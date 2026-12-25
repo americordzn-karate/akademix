@@ -108,3 +108,21 @@ dialog>form,dialog>div:first-child{display:flex;flex-direction:column;flex:1;min
 @media (max-width:480px){body.admin .renglon:has(.marcas){flex-wrap:wrap}.marcas{width:100%}.marcas button{flex:1}.sesion-admin{flex-wrap:wrap}.sesion-admin .interruptor{margin-left:42px}}
 @media (prefers-reduced-motion:no-preference){.mensaje{animation:entra .2s ease-out}@keyframes entra{from{opacity:0;transform:translateY(8px)}}}
 @media print{body.admin{background:#fff}#app,dialog,#mensajes{display:none!important}#impresion{display:grid;grid-template-columns:1fr 1fr;gap:10px}#impresion article{border:1px dashed #777;padding:14px;break-inside:avoid}#impresion .token{font:700 1.4rem monospace;letter-spacing:.08em}}
+/* Grupos y evaluación en línea */
+.bloque{display:block}.panel .nota-aviso{margin-bottom:14px}.botones{margin-top:10px}.cabeza-panel .botones{margin:0}.lista>li{min-width:0}ol.lista{padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}.varios legend{font-weight:600;font-size:.92rem}
+.evaluacion-aviso{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;border:2px solid var(--gis)}.evaluacion-aviso p{margin:2px 0 0}
+.reglas{padding-left:20px;margin:10px 0 18px}.reglas li{margin:6px 0}
+.cinta-eval{position:sticky;top:56px;z-index:4;display:flex;justify-content:space-between;padding:10px 14px;margin:0 0 14px;background:var(--papel);border:1px solid var(--linea);border-radius:10px}#tiempo{font-variant-numeric:tabular-nums}
+.pregunta{border:1px solid var(--linea);padding:18px;margin-bottom:14px}.pregunta legend{float:left;width:100%;color:var(--tenue);font-weight:600;font-size:.85rem;padding:0}.enunciado{clear:both;font-weight:600;padding-top:4px}
+.opcion{display:flex;align-items:center;gap:12px;min-height:48px;padding:10px 12px;margin-top:8px;border:1px solid var(--linea);border-radius:10px;font-weight:400;cursor:pointer;overflow-wrap:anywhere}.opcion:has(:checked){border-color:var(--acento);background:var(--bien-f)}
+input[type=radio]{width:20px!important;height:20px;min-height:0!important;flex:none;margin:0;accent-color:var(--acento)}
+@media (max-width:640px){.sesion-admin{flex-wrap:wrap}.sesion-admin .enlace-bloque{flex-basis:calc(100% - 60px)}.sesion-admin>.enlace.chico{margin-left:42px;flex:1}.sesion-admin .interruptor{margin-left:0!important}}
+.lista-corta{max-height:210px;overflow-y:auto;border:1px solid var(--linea);border-radius:10px;padding:4px 12px;margin-bottom:14px}.lista-corta .casilla{border-top:1px solid var(--linea)}.lista-corta .casilla:first-child{border-top:0}[hidden]{display:none!important}td .etiqueta{margin-left:6px}
+/* Progreso en el programa */
+.progreso{margin-bottom:14px}.progreso .fila-t b{font-size:1.5rem;line-height:1.1}.progreso p{margin:8px 0 0}
+.tramos{display:flex;gap:4px;margin-top:12px}.tramos progress{flex:1;width:0;min-width:0;height:14px}
+.etapas{list-style:none;margin:12px 0 0;padding:0}.etapas li{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:.92rem}.etapas small{color:var(--tenue);white-space:nowrap}
+.marca-etapa{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;border:2px solid var(--linea);flex:none}.marca-etapa .ico{width:13px;height:13px;stroke-width:3}.etapas .completado .marca-etapa{background:var(--mod);border-color:var(--mod);color:#fff}.etapas .actual .marca-etapa{border-color:var(--mod)}.etapas .actual{font-weight:600}.etapas .proximo{color:var(--tenue)}
+.dos-cifras{grid-template-columns:repeat(2,1fr)}.mini{display:block;width:56px;height:6px;margin-top:4px}.version{align-self:center}
+.aviso-version{max-width:520px}.aviso-version ol{padding-left:20px;margin:4px 0}.aviso-version li{margin:6px 0}
